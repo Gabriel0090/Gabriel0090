@@ -57,7 +57,21 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Tools
+### Tools & Methodologies
+
+<p>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/vs-code.svg" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/intellij-idea.svg" alt="IntelliJ IDEA"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/figma.svg" alt="Figma"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/canva.svg" alt="Canva"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/github-copilot.svg" alt="GitHub Copilot"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/codex.svg" alt="Codex"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/claude-code.svg" alt="Claude Code"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/scrum.svg" alt="Scrum"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/kanban.svg" alt="Kanban"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/jira.svg" alt="Jira"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/trello.svg" alt="Trello"/>
+</p>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
