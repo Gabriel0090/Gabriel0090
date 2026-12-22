@@ -88,6 +88,23 @@
 </p>
 
 
+## 🚀 Projeto em destaque
+
+### [Urbs — Mapeamento urbano](https://github.com/bryandarvel/Urbs)
+
+Projeto final desenvolvido em equipe durante a **Residência Full Stack 5.0 do Instituto Eldorado**.
+
+Plataforma que utiliza visão computacional para analisar fotos georreferenciadas, identificar possíveis buracos e pontos de descarte irregular e exibir essas ocorrências em um mapa.
+
+<p>
+  <a href="https://urbs-lac.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Acessar%20projeto-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar demonstração do Urbs"/>
+  </a>
+  <a href="https://github.com/bryandarvel/Urbs">
+    <img src="https://img.shields.io/badge/GitHub-Ver%20repositório-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório do Urbs"/>
+  </a>
+</p>
+
 ---
 
 ## 📊 Estatísticas do GitHub
