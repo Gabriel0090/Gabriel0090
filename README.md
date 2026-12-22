@@ -9,7 +9,7 @@
 <td>
 
 - Sou de **Canoas, RS**
-- Estudante de **Engenharia de Software**
+- Estudante de **Engenharia de Software na Universidade La Salle**
 - Tenho interesse em desenvolvimento de software, aplicações web e banco de dados
 - Gosto de aprender novas tecnologias e transformar ideias em projetos
 
@@ -20,22 +20,81 @@
 </tr>
 </table>
 
+## Projetos selecionados
+
+- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma para conectar pessoas a oportunidades na área de tecnologia, reunindo vagas e informações relevantes em um só lugar.
+- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Analisa imagens georreferenciadas com visão computacional para identificar possíveis buracos e pontos de descarte irregular e mapear as ocorrências.
+- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo desenvolvido com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades e projetos.
+
 ---
 
-## 🚀 Habilidades
+## 🎓 Formação e experiência
 
-<p align="center">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+- **Universidade La Salle** — Engenharia de Software
+- **Instituto Eldorado** — Residência Full Stack 5.0, trilha de Banco de Dados
+
+---
+
+## 🛠️ Skills
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Frontend
+
+<p>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/html5.svg" alt="HTML5"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/css3.svg" alt="CSS3"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/react.svg" alt="React"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/next-js.svg" alt="Next.js"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/tailwind-css.svg" alt="Tailwind CSS"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/vite.svg" alt="Vite"/>
 </p>
 
----
+### Backend & APIs
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-256D85?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+### DevOps, Cloud & Infrastructure
+
+<p>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/git.svg" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/github.svg" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/docker.svg" alt="Docker"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/vercel.svg" alt="Vercel"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/pgadmin.svg" alt="pgAdmin"/>
+</p>
+
+### Tools & Methodologies
+
+<p>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/vs-code.svg" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/intellij-idea.svg" alt="IntelliJ IDEA"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/figma.svg" alt="Figma"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/canva.svg" alt="Canva"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/github-copilot.svg" alt="GitHub Copilot"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/codex.svg" alt="Codex"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/claude-code.svg" alt="Claude Code"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/scrum.svg" alt="Scrum"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/kanban.svg" alt="Kanban"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/jira.svg" alt="Jira"/>
+  <img src="https://raw.githubusercontent.com/bryandarvel/bryandarvel/main/assets/badges/trello.svg" alt="Trello"/>
+</p>
+
+
+
 
 ## 📊 Estatísticas do GitHub
 
