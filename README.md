@@ -4,12 +4,6 @@
 
 ## 💼 Sobre mim
 
-## Projetos selecionados
-
-- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma para conectar pessoas a oportunidades na área de tecnologia, reunindo vagas e informações relevantes em um só lugar.
-- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Analisa imagens georreferenciadas com visão computacional para identificar possíveis buracos e pontos de descarte irregular e mapear as ocorrências.
-- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo desenvolvido com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades e projetos.
-
 <table>
 <tr>
 <td>
@@ -25,6 +19,12 @@
 </td>
 </tr>
 </table>
+
+## Projetos selecionados
+
+- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma para conectar pessoas a oportunidades na área de tecnologia, reunindo vagas e informações relevantes em um só lugar.
+- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Analisa imagens georreferenciadas com visão computacional para identificar possíveis buracos e pontos de descarte irregular e mapear as ocorrências.
+- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo desenvolvido com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades e projetos.
 
 ---
 
