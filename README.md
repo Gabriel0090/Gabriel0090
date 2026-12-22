@@ -88,24 +88,11 @@
 </p>
 
 
-## 🚀 Projeto em destaque
+## Selected projects
 
-### [Urbs — Mapeamento urbano](https://github.com/bryandarvel/Urbs)
-
-Projeto final desenvolvido em equipe durante a **Residência Full Stack 5.0 do Instituto Eldorado**.
-
-Plataforma que utiliza visão computacional para analisar fotos georreferenciadas, identificar possíveis buracos e pontos de descarte irregular e exibir essas ocorrências em um mapa.
-
-<p>
-  <a href="https://urbs-lac.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Acessar%20projeto-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar demonstração do Urbs"/>
-  </a>
-  <a href="https://github.com/bryandarvel/Urbs">
-    <img src="https://img.shields.io/badge/GitHub-Ver%20repositório-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório do Urbs"/>
-  </a>
-</p>
-
----
+- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma voltada à conexão entre pessoas e oportunidades na área de tecnologia.
+- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Utiliza visão computacional para identificar possíveis buracos e pontos de descarte irregular em fotos georreferenciadas e exibir as ocorrências em um mapa.
+- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo para apresentar minha trajetória, habilidades, projetos e informações de contato.
 
 ## 📊 Estatísticas do GitHub
 
