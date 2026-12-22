@@ -88,11 +88,11 @@
 </p>
 
 
-## Selected projects
+## Projetos selecionados
 
-- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma voltada à conexão entre pessoas e oportunidades na área de tecnologia.
-- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Utiliza visão computacional para identificar possíveis buracos e pontos de descarte irregular em fotos georreferenciadas e exibir as ocorrências em um mapa.
-- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo para apresentar minha trajetória, habilidades, projetos e informações de contato.
+- **[RadarTech_](https://github.com/Gabriel0090/RadarTech_)** — Plataforma para conectar pessoas a oportunidades na área de tecnologia, reunindo vagas e informações relevantes em um só lugar.
+- **[Urbs](https://github.com/bryandarvel/Urbs)** · [Live demo](https://urbs-lac.vercel.app/) — Projeto final da Residência Full Stack 5.0 do Instituto Eldorado. Analisa imagens georreferenciadas com visão computacional para identificar possíveis buracos e pontos de descarte irregular e mapear as ocorrências.
+- **[Portifolio](https://github.com/Gabriel0090/Portifolio)** — Portfólio pessoal responsivo desenvolvido com HTML, CSS e JavaScript para apresentar minha trajetória, habilidades e projetos.
 
 ## 📊 Estatísticas do GitHub
 
